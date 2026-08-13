@@ -108,6 +108,15 @@
       transform: translateY(-4px);
       box-shadow: 0 0 60px rgba(249,115,22,0.12);
     }
+
+    /* Hover efek untuk link teknologi di section About */
+    .tech-link {
+      transition: color 0.2s ease;
+      text-decoration: none;
+    }
+    .tech-link:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body class="bg-[#09090b] text-white antialiased">
@@ -154,22 +163,40 @@
 
     <div class="max-w-7xl mx-auto px-5 sm:px-6 pt-28 sm:pt-32 pb-20 w-full">
       <div class="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
-        <div class="text-center lg:text-left">
-          <div class="animate-in delay-1">
+        
+        <!-- Foto (Dipindah ke atas untuk tampilan Mobile) -->
+        <div class="flex justify-center animate-in delay-1 order-1 lg:order-2">
+          <div class="relative float">
+            <div class="w-56 h-64 sm:w-64 sm:h-72 lg:w-72 lg:h-80 rounded-3xl border border-white/10 overflow-hidden pulse-glow">
+              <img src="./IMG_7602.JPG" alt="Muhammad Ajmil Putra Rejab" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+            </div>
+            <div class="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center" style="backdrop-filter: blur(8px);">
+              <i data-lucide="code-2" class="w-5 h-5 text-orange-400"></i>
+            </div>
+            <div class="absolute -bottom-3 -left-3 sm:-bottom-4 sm:-left-4 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center" style="backdrop-filter: blur(8px);">
+              <i data-lucide="smartphone" class="w-5 h-5 text-orange-400"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Teks -->
+        <div class="text-center lg:text-left order-2 lg:order-1">
+          <div class="animate-in delay-2">
             <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs font-medium text-orange-400 mb-6">
               <span class="w-1.5 h-1.5 bg-orange-500 rounded-full animate-pulse"></span>
               Rekayasa Perangkat Lunak
             </span>
           </div>
-          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight animate-in delay-2">
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight animate-in delay-3">
             Muhammad<br>
             <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">Ajmil Putra</span><br>
             Rejab
           </h1>
-          <p class="mt-5 sm:mt-6 text-base sm:text-lg text-zinc-400 font-light leading-relaxed max-w-lg mx-auto lg:mx-0 animate-in delay-3">
+          <p class="mt-5 sm:mt-6 text-base sm:text-lg text-zinc-400 font-light leading-relaxed max-w-lg mx-auto lg:mx-0 animate-in delay-4">
             Siswa SMKN 1 Subang yang berfokus pada pengembangan aplikasi web & mobile. Mengubah ide menjadi solusi digital yang berdampak.
           </p>
-          <div class="mt-7 sm:mt-8 flex flex-wrap gap-3 sm:gap-4 justify-center lg:justify-start animate-in delay-4">
+          <div class="mt-7 sm:mt-8 flex flex-wrap gap-3 sm:gap-4 justify-center lg:justify-start animate-in delay-5">
             <a href="#projects" class="inline-flex items-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 bg-white text-zinc-950 text-sm font-semibold rounded-xl hover:bg-zinc-200 transition-all duration-300" style="box-shadow: 0 10px 15px -3px rgba(255,255,255,0.05);">
               Lihat Proyek
               <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -178,7 +205,7 @@
               Hubungi Saya
             </a>
           </div>
-          <div class="mt-8 sm:mt-10 flex items-center justify-center lg:justify-start gap-6 sm:gap-8 animate-in delay-5">
+          <div class="mt-8 sm:mt-10 flex items-center justify-center lg:justify-start gap-6 sm:gap-8 animate-in delay-6">
             <div>
               <div class="text-2xl font-bold text-white">2+</div>
               <div class="text-xs text-zinc-500 mt-1">Proyek Selesai</div>
@@ -196,29 +223,6 @@
           </div>
         </div>
 
-        <!-- Foto — tampil di semua ukuran layar -->
-        <div class="flex justify-center animate-in delay-5">
-          <div class="relative float">
-            <div class="w-56 h-64 sm:w-64 sm:h-72 lg:w-72 lg:h-80 rounded-3xl border border-white/10 overflow-hidden pulse-glow">
-              <img src="./IMG_7602.JPG" alt="Muhammad Ajmil Putra Rejab" class="w-full h-full object-cover">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
-            </div>
-            <div class="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center" style="backdrop-filter: blur(8px);">
-              <i data-lucide="code-2" class="w-5 h-5 text-orange-400"></i>
-            </div>
-            <div class="absolute -bottom-3 -left-3 sm:-bottom-4 sm:-left-4 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center" style="backdrop-filter: blur(8px);">
-              <i data-lucide="smartphone" class="w-5 h-5 text-orange-400"></i>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-in delay-6">
-      <span class="text-[10px] text-zinc-600 uppercase tracking-widest">Scroll</span>
-      <div class="w-5 h-8 rounded-full border border-zinc-700 flex justify-center pt-1.5">
-        <div class="w-1 h-2 bg-zinc-500 rounded-full animate-bounce"></div>
       </div>
     </div>
   </section>
@@ -235,7 +239,7 @@
       <div class="max-w-3xl mx-auto">
         <div class="glass rounded-2xl p-6 sm:p-8 md:p-10 card-hover">
           <p class="text-zinc-400 font-light leading-relaxed text-base sm:text-lg">
-            Saya adalah seorang siswa dari jurusan <span class="text-white font-medium">Rekayasa Perangkat Lunak</span> di SMKN 1 Subang. Saya sudah pernah mengembangkan aplikasi web menggunakan framework <span class="text-orange-400">Laravel</span> dan <span class="text-orange-400">CodeIgniter</span>, lalu aplikasi mobile dengan framework <span class="text-orange-400">Flutter</span>.
+            Saya adalah seorang siswa dari jurusan <span class="text-white font-medium">Rekayasa Perangkat Lunak</span> di SMKN 1 Subang. Saya sudah pernah mengembangkan aplikasi web menggunakan framework <a href="https://laravel.com" target="_blank" rel="noopener" class="tech-link text-red-400 font-medium">Laravel</a> dan <a href="https://codeigniter.com" target="_blank" rel="noopener" class="tech-link text-orange-400 font-medium">CodeIgniter</a>, lalu aplikasi mobile dengan framework <a href="https://flutter.dev" target="_blank" rel="noopener" class="tech-link text-blue-400 font-medium">Flutter</a>.
           </p>
           <p class="mt-4 text-zinc-400 font-light leading-relaxed text-base sm:text-lg">
             Saya percaya bahwa teknologi bisa menjadi solusi untuk permasalahan nyata. Itulah yang mendorong saya untuk terus belajar dan mengembangkan produk digital yang tidak hanya fungsional, tapi juga memberikan pengalaman pengguna yang baik.
@@ -280,11 +284,11 @@
           <h3 class="text-base sm:text-lg font-medium">Web Development</h3>
           <p class="mt-2 text-xs sm:text-sm text-zinc-500 font-light leading-relaxed">Frontend & Backend menggunakan framework modern</p>
           <div class="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2">
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">Laravel</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">CodeIgniter</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">PHP</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">HTML/CSS</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">JavaScript</span>
+            <a href="https://laravel.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 hover:bg-red-500/20 transition-colors">Laravel</a>
+            <a href="https://codeigniter.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-orange-500/10 border border-orange-500/20 text-orange-400 hover:bg-orange-500/20 transition-colors">CodeIgniter</a>
+            <a href="https://www.php.net" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 hover:bg-indigo-500/20 transition-colors">PHP</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-orange-500/10 border border-orange-500/20 text-orange-400 hover:bg-orange-500/20 transition-colors">HTML/CSS</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-yellow-500/10 border border-yellow-500/20 text-yellow-400 hover:bg-yellow-500/20 transition-colors">JavaScript</a>
           </div>
         </div>
         <!-- Mobile Dev -->
@@ -295,8 +299,8 @@
           <h3 class="text-base sm:text-lg font-medium">Mobile Development</h3>
           <p class="mt-2 text-xs sm:text-sm text-zinc-500 font-light leading-relaxed">Aplikasi mobile cross-platform</p>
           <div class="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2">
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">Flutter</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">Dart</span>
+            <a href="https://flutter.dev" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400 hover:bg-blue-500/20 transition-colors">Flutter</a>
+            <a href="https://dart.dev" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-teal-500/10 border border-teal-500/20 text-teal-400 hover:bg-teal-500/20 transition-colors">Dart</a>
           </div>
         </div>
         <!-- Database -->
@@ -307,9 +311,9 @@
           <h3 class="text-base sm:text-lg font-medium">Database Management</h3>
           <p class="mt-2 text-xs sm:text-sm text-zinc-500 font-light leading-relaxed">Pengelolaan data relational & NoSQL</p>
           <div class="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2">
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">MySQL</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">PostgreSQL</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">MongoDB</span>
+            <a href="https://www.mysql.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-sky-500/10 border border-sky-500/20 text-sky-400 hover:bg-sky-500/20 transition-colors">MySQL</a>
+            <a href="https://www.postgresql.org" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400 hover:bg-blue-500/20 transition-colors">PostgreSQL</a>
+            <a href="https://www.mongodb.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-green-500/10 border border-green-500/20 text-green-400 hover:bg-green-500/20 transition-colors">MongoDB</a>
           </div>
         </div>
         <!-- Tools -->
@@ -320,10 +324,10 @@
           <h3 class="text-base sm:text-lg font-medium">Tools & Lainnya</h3>
           <p class="mt-2 text-xs sm:text-sm text-zinc-500 font-light leading-relaxed">Alat bantu pengembangan & desain</p>
           <div class="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2">
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">Git</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">REST API</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">Figma</span>
-            <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-white/5 border border-white/5 text-zinc-400">Vercel</span>
+            <a href="https://git-scm.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-orange-500/10 border border-orange-500/20 text-orange-400 hover:bg-orange-500/20 transition-colors">Git</a>
+            <a href="https://restfulapi.net" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-violet-500/10 border border-violet-500/20 text-violet-400 hover:bg-violet-500/20 transition-colors">REST API</a>
+            <a href="https://www.figma.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-pink-500/10 border border-pink-500/20 text-pink-400 hover:bg-pink-500/20 transition-colors">Figma</a>
+            <a href="https://vercel.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-medium rounded-lg bg-zinc-500/10 border border-zinc-500/20 text-zinc-300 hover:bg-zinc-500/20 transition-colors">Vercel</a>
           </div>
         </div>
       </div>
@@ -356,7 +360,7 @@
               <h3 class="text-lg sm:text-xl font-medium">Subang Innovation Festival</h3>
               <p class="mt-2 text-xs sm:text-sm text-zinc-400 font-light leading-relaxed">Meraih peringkat pertama dalam kompetisi tingkat kabupaten kategori Pelajar SMA/SMK/MA dengan aplikasi <span class="text-white font-medium">BuTaGi (Buku Tamu Digital)</span>.</p>
               <div class="mt-3 sm:mt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-pink-500/10 border border-pink-500/20 text-pink-400">CodeIgniter 3</span>
+                <a href="https://codeigniter.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-orange-500/10 border border-orange-500/20 text-orange-400 hover:bg-orange-500/20 transition-colors">CodeIgniter 3</a>
                 <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400">Inovasi Produk</span>
                 <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-green-500/10 border border-green-500/20 text-green-400">Presentasi Teknis</span>
               </div>
@@ -376,10 +380,10 @@
               <h3 class="text-lg sm:text-xl font-medium">Pengembangan Aplikasi Web & Mobile</h3>
               <p class="mt-2 text-xs sm:text-sm text-zinc-400 font-light leading-relaxed">Mengembangkan solusi perangkat lunak menggunakan Laravel, CodeIgniter, dan Flutter. Menerjemahkan kebutuhan pengguna ke antarmuka yang intuitif dan responsif.</p>
               <div class="mt-3 sm:mt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-red-500/10 border border-red-500/20 text-red-400">Laravel</span>
-                <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-orange-500/10 border border-orange-500/20 text-orange-400">CodeIgniter</span>
-                <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400">Flutter</span>
-                <span class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-violet-500/10 border border-violet-500/20 text-violet-400">REST API</span>
+                <a href="https://laravel.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 hover:bg-red-500/20 transition-colors">Laravel</a>
+                <a href="https://codeigniter.com" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-orange-500/10 border border-orange-500/20 text-orange-400 hover:bg-orange-500/20 transition-colors">CodeIgniter</a>
+                <a href="https://flutter.dev" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 hover:bg-cyan-500/20 transition-colors">Flutter</a>
+                <a href="https://restfulapi.net" target="_blank" rel="noopener" class="px-2 sm:px-2.5 py-0.5 sm:py-1 text-[10px] font-medium rounded-lg bg-violet-500/10 border border-violet-500/20 text-violet-400 hover:bg-violet-500/20 transition-colors">REST API</a>
               </div>
             </div>
           </div>
@@ -412,8 +416,6 @@
         <div class="mt-4 w-16 h-0.5 bg-gradient-to-r from-transparent via-orange-500 to-transparent mx-auto"></div>
       </div>
       <div class="grid sm:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
-
-        <!-- YDownloader -->
         <a href="https://ydownloader-psi.vercel.app/" target="_blank" rel="noopener" class="project-card-ydownloader rounded-2xl p-6 sm:p-8 block group">
           <div class="flex items-center justify-between mb-4 sm:mb-5">
             <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center">
@@ -433,7 +435,6 @@
           </div>
         </a>
 
-        <!-- Kastra -->
         <a href="https://kastra-app.vercel.app/" target="_blank" rel="noopener" class="project-card-kastra rounded-2xl p-6 sm:p-8 block group">
           <div class="flex items-center justify-between mb-4 sm:mb-5">
             <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center">
@@ -452,7 +453,6 @@
             <img src="./apk.png" alt="Kastra Screenshot" loading="lazy" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-[1.03]">
           </div>
         </a>
-
       </div>
     </div>
   </section>
@@ -460,36 +460,73 @@
   <!-- Certifications Section -->
   <section id="certifications" class="py-16 sm:py-24 relative">
     <div class="absolute inset-0 bg-gradient-to-b from-transparent via-orange-500/[0.02] to-transparent"></div>
-    <div class="max-w-7xl mx-auto px-5 sm:px-6 relative">
+    <div class="max-w-4xl mx-auto px-5 sm:px-6 relative">
       <div class="text-center mb-12 sm:mb-16">
         <span class="text-xs font-bold text-orange-500 uppercase tracking-widest">Sertifikasi</span>
         <h2 class="mt-4 text-2xl sm:text-3xl font-semibold tracking-tight">Sertifikat & Penghargaan</h2>
         <div class="mt-4 w-16 h-0.5 bg-gradient-to-r from-transparent via-orange-500 to-transparent mx-auto"></div>
       </div>
 
-      <div class="max-w-3xl mx-auto">
-        <a href="./Butagi_Piagam%20SIF%202025.jpg" target="_blank" class="block group">
-          <div class="relative rounded-2xl overflow-hidden border border-orange-500/20 bg-gradient-to-br from-orange-500/[0.03] to-transparent cert-card-main" style="box-shadow: 0 0 40px rgba(249,115,22,0.08);">
-            <div class="overflow-hidden">
-              <img src="./Butagi_Piagam%20SIF%202025.jpg" alt="Juara 1 Subang Innovation Festival 2025" loading="lazy" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-[1.02]">
+      <div class="space-y-6 sm:space-y-8">
+        
+        <!-- 1. Sertifikat Lomba -->
+        <div class="glass rounded-2xl p-4 sm:p-6 card-hover">
+          <div class="flex items-center gap-3 sm:gap-4 mb-4 sm:mb-5">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center shrink-0">
+              <i data-lucide="trophy" class="w-5 h-5 text-orange-400"></i>
             </div>
-            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
-            <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 md:p-8">
-              <div class="flex items-center gap-2 sm:gap-3 mb-1.5 sm:mb-2">
-                <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-orange-500/20 border border-orange-500/30 flex items-center justify-center">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-400"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-                </div>
-                <span class="px-2.5 sm:px-3 py-0.5 sm:py-1 text-[9px] sm:text-[10px] font-bold uppercase tracking-wider rounded-full bg-orange-500/20 text-orange-300 border border-orange-500/30">2025</span>
-              </div>
-              <h3 class="text-base sm:text-xl md:text-2xl font-semibold text-white">Juara 1 Subang Innovation Festival</h3>
-              <p class="text-xs sm:text-sm text-zinc-300 mt-0.5 sm:mt-1 font-light">Kategori Pelajar SMA/SMK/MA — Piagam SIF 2025</p>
-              <div class="mt-2 sm:mt-3 flex items-center gap-1.5 text-[10px] sm:text-xs text-orange-300/70 group-hover:text-orange-300 transition-colors">
-                <span>Klik untuk melihat sertifikat</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
-              </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-medium">Juara 1 Subang Innovation Festival</h3>
+              <p class="text-xs sm:text-sm text-zinc-500">Kategori Pelajar SMA/SMK/MA — 2025</p>
             </div>
           </div>
-        </a>
+          <a href="./Butagi_Piagam SIF 2025.jpg" target="_blank" class="block group rounded-xl overflow-hidden border border-white/10">
+            <img src="./Butagi_Piagam SIF 2025.jpg" alt="Juara 1 Subang Innovation Festival 2025" loading="lazy" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-[1.02]">
+          </a>
+        </div>
+
+        <!-- 2. Sertifikat PKL -->
+        <div class="glass rounded-2xl p-4 sm:p-6 card-hover">
+          <div class="flex items-center gap-3 sm:gap-4 mb-4 sm:mb-5">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center shrink-0">
+              <i data-lucide="briefcase" class="w-5 h-5 text-blue-400"></i>
+            </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-medium">Sertifikat Praktik Kerja Lapangan (PKL)</h3>
+              <p class="text-xs sm:text-sm text-zinc-500">Pelaksanaan Magang Industri — 2024</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+            <a href="./Certificate_Muhammad Ajmil Putra Rejab_page-0001.jpg" target="_blank" class="block group rounded-xl overflow-hidden border border-white/10">
+              <img src="./Certificate_Muhammad Ajmil Putra Rejab_page-0001.jpg" alt="Sertifikat PKL 1" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-[1.02]">
+            </a>
+            <a href="./Certificate_Muhammad Ajmil Putra Rejab_page-0002.jpg" target="_blank" class="block group rounded-xl overflow-hidden border border-white/10">
+              <img src="./Certificate_Muhammad Ajmil Putra Rejab_page-0002.jpg" alt="Sertifikat PKL 2" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-[1.02]">
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Sertifikat Ujikom
+        <div class="glass rounded-2xl p-4 sm:p-6 card-hover">
+          <div class="flex items-center gap-3 sm:gap-4 mb-4 sm:mb-5">
+            <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center shrink-0">
+              <i data-lucide="badge-check" class="w-5 h-5 text-green-400"></i>
+            </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-medium">Sertifikat Uji Kompetensi Keahlian (Ujikom)</h3>
+              <p class="text-xs sm:text-sm text-zinc-500">Ujikom Sekolah — 2025</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+            <a href="./ujikom-1.jpg" target="_blank" class="block group rounded-xl overflow-hidden border border-white/10">
+              <img src="./ujikom-1.jpg" alt="Sertifikat Ujikom 1" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-[1.02]">
+            </a>
+            <a href="./ujikom-2.jpg" target="_blank" class="block group rounded-xl overflow-hidden border border-white/10">
+              <img src="./ujikom-2.jpg" alt="Sertifikat Ujikom 2" loading="lazy" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-[1.02]">
+            </a>
+          </div>
+        </div> -->
+
       </div>
     </div>
   </section>
